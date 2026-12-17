@@ -1,0 +1,31 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "name": "Vovinam Frappe",
+  "entryPoints": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "src/main.ts"
+  ],
+  "out": "docs",
+  "readme": "README.md",
+  "includeVersion": false,
+  "excludePrivate": true,
+  "lang": "fr",
+  "validation": {
+    "notExported": true,
+    "invalidLink": true,
+    "notDocumented": true
+  },
+  "plugin": [
+    "./tools/docs/umlclass-fix.mjs",
+    "typedoc-umlclass"
+  ],
+  "umlClassDiagram": {
+    "type": "detailed",
+    "location": "local",
+    "format": "svg",
+    "hideProgressBar": true,
+    "sectionTitle": "Diagramme de classes"
+  }
+}
